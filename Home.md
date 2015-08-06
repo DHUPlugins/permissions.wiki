@@ -4,6 +4,7 @@
 
 | Command                          | Permission Node | Example                                                               | Description                                                        |
 |----------------------------------|-----------------|-----------------------------------------------------------------------|--------------------------------------------------------------------|
+| /getgamemode <player> | tk.getgm | /getgamemode Stale_Muffins | Displays a user's current gamemode. |
 | /totalnick <nickname>            | tk.totalnick    | /totalnick nickname                                                   | Gives the player a nickname without it  being preceded by a tilde. |
 | /reallist                        | tk.reallist     | /reallist                                                             | Displays a list of all players, including those in using /v.       |
 | /forcemsg <player> <message>     | tk.forcemsg     | /forcemsg Stale_Muffins Even though you're in /v,  I can message you. | Allows the player to message a player, including those in /v.      |
