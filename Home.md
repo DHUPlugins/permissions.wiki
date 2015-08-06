@@ -23,4 +23,4 @@
 | /addword <word>           | cc.addword        | /addword hell                                  | Adds a word to the blacklist.                                             |
 | /removeword <word>        | cc.removeword     | /removeword hell                               | Removes a word from the blacklist.                                        |
 | /listrecipients           | cc.listrecipients | /listrecipients                                | Displays a list of censorship notifications recipients.                   |
-| /cctoggle <setting>       | cc.toggle         | /cctoggle useCustomMessages  /cctoggle hideLag |                                                                           |
+| /cctoggle <setting>       | cc.toggle         | /cctoggle useCustomMessages  /cctoggle hideLag | Toggles CleanChat configuration settings.                                                                          |
