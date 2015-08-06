@@ -11,4 +11,4 @@
 | /checkperm <player> <permission> | tk.checkperm    | /checkperm Stale_Muffins tk.checkperm                                 | Checks if a player is allowed a certain permission.                |
 | /getflyers                       | tk.getflyers    | /getflyers                                                            | Displays a list of all players who are flying.                     |
 | /getcoords <player>              | tk.getcoords    | /getcoords Stale_Muffins                                              | Displays the current coordinate location of a player.              |
-| /getworld <player>               | tk.getworld     | /getworld Stale_Muffins                                               |                                                                    |
+| /getworld <player>               | tk.getworld     | /getworld Stale_Muffins   | Displays a user's current world.                                             |                                                                    |
