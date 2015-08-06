@@ -1,6 +1,6 @@
 # Permissions
 
-## CleanChat
+## Toolkit
 
 | Command                          | Permission Node | Example                                                               | Description                                                        |
 |----------------------------------|-----------------|-----------------------------------------------------------------------|--------------------------------------------------------------------|
@@ -12,3 +12,15 @@
 | /getflyers                       | tk.getflyers    | /getflyers                                                            | Displays a list of all players who are flying.                     |
 | /getcoords <player>              | tk.getcoords    | /getcoords Stale_Muffins                                              | Displays the current coordinate location of a player.              |
 | /getworld <player>               | tk.getworld     | /getworld Stale_Muffins   | Displays a user's current world.                                             |                                                                    |
+
+##CleanChat
+
+| Command                   | Permission Node   | Example                                        | Description                                                               |
+|---------------------------|-------------------|------------------------------------------------|---------------------------------------------------------------------------|
+| /cleanchat                | N/A               | /cleanchat                                     | Displays the current CleanChat version, and configuration.                |
+| /addrecipient <player>    | cc.add            | /addrecipient Stale_Muffins                    | Adds someone to the list of recipients for censorship notifications.      |
+| /removerecipient <player> | cc.remove         | /removerecipient Stale_Muffins                 | Removes someone from the list of recipients for censorship notifications. |
+| /addword <word>           | cc.addword        | /addword hell                                  | Adds a word to the blacklist.                                             |
+| /removeword <word>        | cc.removeword     | /removeword hell                               | Removes a word from the blacklist.                                        |
+| /listrecipients           | cc.listrecipients | /listrecipients                                | Displays a list of censorship notifications recipients.                   |
+| /cctoggle <setting>       | cc.toggle         | /cctoggle useCustomMessages  /cctoggle hideLag |                                                                           |
